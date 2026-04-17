@@ -19,10 +19,10 @@
 | Mod | Description |
 |-----|-------------|
 | **GrimAC** | Anti-cheat system detecting movement/combat cheats |
-| **Anti-Xray** | Hides ores from x-ray texture packs/hacks |
-| **Panda Anti Exploit** | Blocks various game exploits |
+| **AntiXray** | Hides ores from x-ray texture packs/hacks |
+| **Panda Anti-Exploit** | Blocks various game exploits |
 | **CrashExploitFixer** | Prevents crash exploits that can kick/crash players |
-| **SeedGuard** | Hides world seed so players can't find structures |
+| **Seed Guard** | Hides world seed so players can't find structures |
 | **No Chat Reports** | Disables Mojang's chat reporting system to protect player privacy |
 
 ## Admin & Management Tools
@@ -30,12 +30,12 @@
 | Mod | Description |
 |-----|-------------|
 | **Ledger** | Logs block changes with rollback capability |
-| **InvView** | Lets admins view player inventories |
+| **Inv View** | Lets admins view player inventories |
 | **Spark** | Performance profiler to diagnose lag sources |
 | **TabTPS** | Shows server TPS and performance stats in the tab list |
-| **Chunky** | Pre-generates world chunks to reduce lag |
-| **FastBack** | Automated world backups |
-| **Squaremap** | Web-based live map of your world |
+| **Chunky** | Pre-generates world chunks to reduce lag, not needed when DH is installed |
+| **Fast Backups** | Automated world backups |
+| **BlueMap** | Web-based live map of your world |
 
 ## Player Features
 
